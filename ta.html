@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>
+/* Apply the saved theme before first paint — no flash of the wrong theme. */
+try {
+  var saved = JSON.parse(localStorage.getItem('aikit.4dtoto') || 'null');
+  if (saved && saved.theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+} catch (e) {}
+</script>
+<title>4D TOTO AI — கனவு, நினைவு, சகுனம் → எண்கள்</title>
+<meta name="description" content="கனவு, நினைவு அல்லது கவனித்த ஒன்றை எழுதுங்கள். ஒவ்வொரு எண்ணுக்கும் காரணத்துடன் 4D தொகுப்புகளும் TOTO வரிசைகளும் உங்கள் சாதனத்திலேயே உருவாக்கப்படும்.">
+<meta name="keywords" content="dream numbers, 4D numbers, TOTO numbers, dream to 4D, omen numbers, number generator, bring your own AI">
+<meta name="author" content="AIKit">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" id="themeColor" content="#f4f0e6">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://jctansg.github.io/4dtoto-ai/ta.html">
+<link rel="alternate" hreflang="en" href="https://jctansg.github.io/4dtoto-ai/">
+<link rel="alternate" hreflang="zh" href="https://jctansg.github.io/4dtoto-ai/zh.html">
+<link rel="alternate" hreflang="ms" href="https://jctansg.github.io/4dtoto-ai/ms.html">
+<link rel="alternate" hreflang="ta" href="https://jctansg.github.io/4dtoto-ai/ta.html">
+<link rel="alternate" hreflang="x-default" href="https://jctansg.github.io/4dtoto-ai/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jctansg.github.io/4dtoto-ai/ta.html">
+<meta property="og:title" content="4D TOTO AI — கனவு, நினைவு, சகுனம் → எண்கள்">
+<meta property="og:description" content="ஒரு பெட்டி, ஒரு பொத்தான். நீங்கள் கண்டதை எழுதி, ஒவ்வொன்றிற்கும் காரணமுள்ள எண்களைப் பெறுங்கள்.">
+<meta property="og:site_name" content="AIKit">
+<meta property="og:locale" content="ta_IN">
+<meta property="og:locale:alternate" content="en">
+<meta property="og:locale:alternate" content="zh">
+<meta property="og:locale:alternate" content="ms">
+<meta property="og:locale:alternate" content="ta">
+<meta property="og:image" content="https://jctansg.github.io/4dtoto-ai/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="4D TOTO AI — turn a dream into 4D sets and TOTO lines.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="4D TOTO AI — கனவு, நினைவு, சகுனம் → எண்கள்">
+<meta name="twitter:description" content="கனவை எழுதுங்கள். உங்கள் சாதனத்தில் 4D தொகுப்புகளும் TOTO வரிசைகளும் உருவாக்கப்படும்.">
+<meta name="twitter:image" content="https://jctansg.github.io/4dtoto-ai/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "url": "https://jctansg.github.io/4dtoto-ai/ta.html",
+  "inLanguage": "ta",
+  "name": "4D TOTO AI",
+  "description": "கனவு, நினைவு அல்லது கவனித்த ஒன்றை எழுதுங்கள். ஒவ்வொரு எண்ணுக்கும் காரணத்துடன் 4D தொகுப்புகளும் TOTO வரிசைகளும் உங்கள் சாதனத்திலேயே உருவாக்கப்படும்.",
+  "applicationCategory": "EntertainmentApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Dream-to-number cipher with a reason for every set",
+    "4D sets and two TOTO lines from one short entry",
+    "On-device symbol lexicon and deterministic number rules",
+    "Optional streaming AI reading through your own endpoint",
+    "Draw archive and ticket ledger with group settlement",
+    "Four UI languages, dark mode and installable PWA"
+  ]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="bar">
+    <button class="brand" id="brandHome" type="button" aria-label="4D TOTO AI, back to the top" data-i18n-attr="aria-label:brand.home">
+      <span class="sigil" aria-hidden="true">4D</span>
+      <span class="brandName">4D TOTO AI</span>
+    </button>
+    <div class="barRight">
+      <button class="btn primary tiny connectBtn" id="connectBtn" type="button" aria-label="Connect your AI" title="Connect an AI endpoint for the written reading" data-i18n-attr="aria-label:header.connect;title:header.connectTitle">
+        <svg class="connectIco" viewBox="5 1 14 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>
+        <span class="connectTxt" data-i18n="header.connect">Connect your AI</span><span class="connectShort">AI</span>
+      </button>
+      <button class="statusPill" id="statusPill" type="button" title="Open AI settings" data-i18n-attr="title:header.aiSettingsTitle" hidden>
+        <i></i><span id="statusText">—</span>
+      </button>
+      <button class="iconBtn" id="settingsBtn" type="button" aria-label="AI endpoint settings" title="AI endpoint settings" data-i18n-attr="aria-label:header.aiSettings;title:header.aiSettings" hidden>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.4M12 18.6V21M3 12h2.4M18.6 12H21M5.6 5.6l1.7 1.7M16.7 16.7l1.7 1.7M18.4 5.6l-1.7 1.7M7.3 16.7l-1.7 1.7"/></svg>
+      </button>
+      <div class="lang-select" id="langSelect">
+        <button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" data-i18n-attr="aria-label:header.language">
+          <span class="lang-full">English</span><span class="lang-code">EN</span>
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="lang-menu" role="listbox" hidden>
+          <li role="option" data-value="index.html" data-full="English" data-code="EN" aria-selected="false">English</li>
+          <li role="option" data-value="zh.html" data-full="中文" data-code="ZH" aria-selected="false">中文</li>
+          <li role="option" data-value="ms.html" data-full="Bahasa Melayu" data-code="MS" aria-selected="false">Bahasa Melayu</li>
+          <li role="option" data-value="ta.html" data-full="தமிழ்" data-code="TA" aria-selected="true">தமிழ்</li>
+        </ul>
+      </div>
+      <button class="shareBtn" id="shareBtn" type="button" aria-label="Share" title="Share" data-i18n-attr="aria-label:header.share;title:header.share">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg>
+        <span class="shareTxt" data-i18n="header.share">Share</span>
+      </button>
+      <button class="iconBtn" id="manageBtn" type="button" title="Draw archive &amp; ticket ledger" aria-label="Open the archive and ticket ledger" data-i18n-attr="title:header.manageTitle;aria-label:header.manageAria">
+        <svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg>
+      </button>
+      <button class="iconBtn" id="themeBtn" type="button" aria-label="Switch colour theme" data-i18n-attr="aria-label:header.theme">
+        <svg class="iconSun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>
+        <svg class="iconMoon" viewBox="0 0 24 24"><path d="M20 14.4A8.2 8.2 0 0 1 9.6 4 8.4 8.4 0 1 0 20 14.4Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="homeView">
+  <section class="intro">
+    <p class="eyebrow" data-i18n="intro.eyebrow">ai dream reader · 4D · TOTO</p>
+    <h1 data-i18n-html="intro.h1">Turn a dream into <em>4D and TOTO numbers.</em></h1>
+    <p class="lede" data-i18n="intro.lede">Describe a dream, a memory, or an omen like a snake on the stairs or the number 47 on a gate. The AI reads the signs and turns them into 4D sets and TOTO lines you can play, with its reasoning in the reading if you want it.</p>
+  </section>
+
+  <form class="panel entry" id="entryForm">
+    <label class="srOnly" for="entry" data-i18n="entry.label">Your dream, memory or omen</label>
+    <textarea id="entry" rows="4" maxlength="1200" autocomplete="off" spellcheck="true" placeholder="Describe a dream, a memory, or an omen (indicate how it felt helps too.) e.g. I saw snake curled on the stairs, the number 47 on the gate, a bird crossed my path. " data-i18n-attr="placeholder:entry.placeholder"></textarea>
+    <div class="entryFoot">
+      <span class="fine" id="charCount">0</span>
+      <div class="entryActions">
+        <button class="linkBtn" id="clearEntry" type="button" data-i18n="common.clear">Clear</button>
+        <button class="btn primary" type="submit" data-i18n="entry.analyze">Analyze</button>
+      </div>
+    </div>
+  </form>
+  <p class="fine note" id="entryNote" data-i18n="entry.disclaimer">Numbers are for play and reflection — never a prediction, and never a reason to spend money you need.</p>
+
+  <div id="result" class="result" hidden>
+    <article class="panel nums">
+      <div class="panelHead">
+        <span class="eyebrow" data-i18n="results.eyebrow">your numbers</span>
+        <div class="headActions">
+          <button class="iconBtn sm" id="readBtn" type="button" title="Open the reading" aria-label="Open the reading" data-i18n-attr="title:results.openReading;aria-label:results.openReading">
+            <svg viewBox="0 0 24 24"><path d="M12 3.2l1.7 4.6 4.6 1.7-4.6 1.7L12 15.8l-1.7-4.6L5.7 9.5l4.6-1.7z"/><path d="M18.4 15.4l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>
+          </button>
+          <button class="iconBtn sm" id="copyBtn" type="button" title="Copy the numbers" aria-label="Copy all numbers" data-i18n-attr="title:results.copyTitle;aria-label:results.copyAria">
+            <svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.2"/><path d="M15 5.5V5a2 2 0 0 0-2-2H5.6A2.6 2.6 0 0 0 3 5.6V15a2 2 0 0 0 2 2h.5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <h3 class="blockTitle">4D <span id="fourMeta"></span></h3>
+      <div id="fourGrid" class="numGrid"></div>
+
+      <h3 class="blockTitle">TOTO <span data-i18n="results.totoSub">six from 1–49</span></h3>
+      <div id="totoWrap" class="totoWrap"></div>
+
+      <details class="signs" id="signsBox">
+        <summary><span id="symMeta">signs read</span></summary>
+        <div id="symGrid" class="symGrid"></div>
+        <div id="factList" class="factList"></div>
+      </details>
+
+      <p class="fine" id="freqFoot"></p>
+    </article>
+  </div>
+</main>
+
+<!-- ======================= READING (hidden behind the sparkle) ======================= -->
+<div class="modal" id="readingModal" hidden>
+  <div class="modalBack" data-close="reading"></div>
+  <div class="modalCard readCard" role="dialog" aria-modal="true" aria-labelledby="readTitle">
+    <div class="modalHead">
+      <span class="eyebrow" id="readTitle" data-i18n="reading.title">the reading</span>
+      <div class="headActions">
+        <button class="miniBtn" id="aiBtn" type="button" data-i18n="reading.btnWrite">AI reading</button>
+        <button class="miniBtn" id="stopBtn" type="button" data-i18n="reading.stop" hidden>Stop</button>
+        <button class="iconBtn sm" id="aiCfgBtn" type="button" title="AI endpoint settings" aria-label="AI endpoint settings" data-i18n-attr="title:header.aiSettings;aria-label:header.aiSettings">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.4M12 18.6V21M3 12h2.4M18.6 12H21M5.6 5.6l1.7 1.7M16.7 16.7l1.7 1.7M18.4 5.6l-1.7 1.7M7.3 16.7l-1.7 1.7"/></svg>
+        </button>
+        <button class="iconBtn sm" type="button" data-close="reading" aria-label="Close the reading" data-i18n-attr="aria-label:reading.close">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="prose" id="readText"></div>
+    <p class="fine err" id="readErr" hidden></p>
+  </div>
+</div>
+
+<!-- ======================= MANAGE PAGE (archive + ledger) ======================= -->
+<section class="managePage" id="manageView" hidden aria-labelledby="manageTitle">
+  <div class="manageTop">
+    <div>
+      <p class="eyebrow" data-i18n="manage.eyebrow">kept on this device</p>
+      <h1 id="manageTitle" data-i18n="manage.title">Your archive &amp; ledger</h1>
+      <p class="lede" data-i18n="manage.lede">Paste the draw results you already have to build a hit history for every number you generate. Log each ticket, alone or split with a group, and the settlement shows where you stand.</p>
+    </div>
+    <div class="manageActions">
+      <div class="seg" id="manageSeg" role="group" aria-label="Manage section" data-i18n-attr="aria-label:manage.sectionAria">
+        <button class="segBtn" type="button" data-pane="archive" aria-pressed="true" data-i18n="manage.tabArchive">Archive</button>
+        <button class="segBtn" type="button" data-pane="ledger" aria-pressed="false" data-i18n="manage.tabLedger">Ledger</button>
+      </div>
+      <button class="btn ghost tiny" id="manageBack" type="button" data-i18n="manage.back">Back to numbers</button>
+    </div>
+  </div>
+  <div class="manageCard">
+
+    <!-- archive -->
+    <div class="pane" id="pane-archive">
+      <div class="kpis" id="histKpis"></div>
+      <div class="twoCol">
+        <div>
+          <div class="subPanel">
+            <div class="subTitle"><span data-i18n="archive.addResults">add draw results</span></div>
+            <div class="seg" id="gameSeg" role="group" aria-label="Game" data-i18n-attr="aria-label:archive.gameAria">
+              <button class="segBtn" type="button" data-game="four" aria-pressed="true">4D</button>
+              <button class="segBtn" type="button" data-game="toto" aria-pressed="false">TOTO</button>
+            </div>
+            <div class="field">
+              <label for="drawsInput"><span data-i18n="archive.drawsLabel">One draw per line</span> <span data-i18n="archive.drawsHint">date optional · numbers spaced</span></label>
+              <textarea id="drawsInput" class="input mono" rows="4" placeholder="2026-11-30 0412 8891 2277 6304 5198" data-i18n-attr="placeholder:archive.phFour"></textarea>
+            </div>
+            <div class="beginRow">
+              <button class="btn primary tiny" id="addDraws" type="button" data-i18n="archive.addDraws">Add draws</button>
+              <button class="miniBtn" id="sampleBtn" type="button" data-i18n="archive.sample">Sample</button>
+              <button class="miniBtn" id="clearHist" type="button" data-i18n="common.clear">Clear</button>
+            </div>
+            <p class="fine noteGap" id="histNote" data-i18n="archive.sampleNote">Sample draws are generated on this device — not official results.</p>
+          </div>
+        </div>
+        <div>
+          <div class="subPanel">
+            <div class="subTitle"><span data-i18n="archive.hotFour">most frequent 4D</span><span id="hotFourMeta"></span></div>
+            <div id="hotFour" class="rankList"></div>
+            <div class="subTitle subGap"><span data-i18n="archive.hotToto">hottest TOTO</span><span id="hotTotoMeta"></span></div>
+            <div id="hotToto" class="rankList"></div>
+          </div>
+        </div>
+      </div>
+      <p class="fine noteGap" data-i18n="archive.footnote">Frequencies come only from this archive. A fair 4D draw gives any exact number a 1-in-10,000 chance, so “unseen” is normal.</p>
+    </div>
+
+    <!-- ledger -->
+    <div class="pane" id="pane-ledger" hidden>
+      <div class="kpis" id="ledKpis"></div>
+      <div class="twoCol">
+        <form class="ticketForm" id="ticketForm">
+          <div class="subTitle"><span data-i18n="ledger.logTicket">log a ticket</span></div>
+          <div class="row2">
+            <div class="field">
+              <label for="tkDate" data-i18n="ledger.date">Date</label>
+              <input class="input" type="date" id="tkDate">
+            </div>
+            <div class="field">
+              <label for="tkGame" data-i18n="ledger.game">Game</label>
+              <select class="input" id="tkGame">
+                <option value="4D">4D</option>
+                <option value="TOTO">TOTO</option>
+                <option value="Scratch" data-i18n="ledger.gameScratch">Scratch card</option>
+                <option value="Other" data-i18n="ledger.gameOther">Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="tkStake" data-i18n="ledger.stake">Stake</label>
+              <input class="input" type="number" id="tkStake" inputmode="decimal" min="0" step="0.10" placeholder="10.00">
+            </div>
+            <div class="field">
+              <label for="tkWon" data-i18n="ledger.returned">Returned</label>
+              <input class="input" type="number" id="tkWon" inputmode="decimal" min="0" step="0.10" placeholder="0.00">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tkNote"><span data-i18n="ledger.note">Note</span> <span data-i18n="ledger.noteHint">numbers played</span></label>
+            <input class="input" type="text" id="tkNote" maxlength="140" placeholder="3827 · snake &amp; rain">
+          </div>
+          <label class="groupToggle" for="tkGroup">
+            <input type="checkbox" id="tkGroup">
+            <span data-i18n="ledger.groupToggle">A group bet — split the stake and the winnings</span>
+          </label>
+          <div class="groupFields" id="groupFields" hidden>
+            <div id="peopleList"></div>
+            <div class="beginRow" style="margin-top:6px">
+              <button class="miniBtn" id="addPerson" type="button" data-i18n="ledger.addPerson">+ Person</button>
+              <button class="miniBtn" id="splitEven" type="button" data-i18n="ledger.splitEven">Split evenly</button>
+            </div>
+            <div class="groupMeta" id="groupMeta"></div>
+          </div>
+          <div class="beginRow">
+            <button class="btn primary tiny" type="submit" data-i18n="ledger.addTicket">Add to ledger</button>
+            <span class="fine err" id="ticketErr"></span>
+          </div>
+        </form>
+
+        <div>
+          <div class="subPanel">
+            <div class="subTitle"><span data-i18n="ledger.groupSettlement">group settlement</span><span id="groupTotal"></span></div>
+            <div id="settle" class="settle"></div>
+            <p class="settleFoot" data-i18n="ledger.settlementNote">Return is each person’s share of every pot they were in, minus what they chipped in.</p>
+          </div>
+          <div class="subTitle subGap"><span data-i18n="ledger.ticketLog">ticket log</span><button class="miniBtn" id="clearTickets" type="button" data-i18n="common.clear">Clear</button></div>
+          <div id="ticketList" class="ticketList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= AI SETTINGS ======================= -->
+<div class="sheet" id="settingsModal" hidden>
+  <div class="sheetBackdrop" data-close="settings"></div>
+  <form class="sheetPanel" id="settingsForm" novalidate role="dialog" aria-modal="true" aria-labelledby="setTitle">
+    <div class="sheetHead">
+      <div>
+        <h2 id="setTitle" data-i18n="settings.title">AI settings</h2>
+        <p data-i18n="settings.intro">Any OpenAI-compatible chat completions API: OpenAI, OpenRouter, Groq, LM Studio, Ollama, vLLM…</p>
+      </div>
+      <button class="closeBtn" type="button" data-close="settings" aria-label="Close settings" data-i18n-attr="aria-label:settings.close">✕</button>
+    </div>
+
+    <div class="field" style="margin-top:0">
+      <label for="cfgUrl"><span data-i18n="settings.baseUrl">Base URL</span> <span data-i18n="settings.baseUrlHint">https://…</span></label>
+      <input class="input" id="cfgUrl" type="url" autocomplete="off" spellcheck="false" placeholder="https://api.openai.com/v1">
+      <p class="hintLine"><span data-i18n="settings.resolvedEndpoint">Resolved endpoint:</span> <code id="cfgResolved">—</code></p>
+    </div>
+
+    <div class="field">
+      <label for="cfgKey"><span data-i18n="settings.apiKey">API key</span> <span data-i18n="settings.apiKeyHint">stored in this browser</span></label>
+      <div class="keyRow">
+        <input class="input" id="cfgKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…">
+        <button class="btn ghost sm" id="toggleKey" type="button">Show</button>
+      </div>
+      <p class="hintLine" data-i18n="settings.noAuthHint">Leave blank for local servers that need no auth.</p>
+    </div>
+
+    <div class="field">
+      <label for="cfgModel"><span data-i18n="settings.model">Model</span> <span data-i18n="settings.modelHint">exact id</span></label>
+      <div class="keyRow">
+        <input class="input" id="cfgModel" type="text" autocomplete="off" spellcheck="false" placeholder="gpt-4o-mini">
+        <button class="btn ghost sm" id="fetchModels" type="button" data-i18n="settings.list">List</button>
+      </div>
+      <div class="modelChips" id="modelChips" hidden></div>
+    </div>
+
+    <div class="field">
+      <label for="cfgTemp"><span data-i18n="settings.temperature">Temperature</span> <span id="tempOut">0.8</span></label>
+      <input id="cfgTemp" class="tempRange" type="range" min="0" max="1.3" step="0.1" value="0.8">
+    </div>
+
+    <div class="sheetFoot">
+      <button class="btn ghost sm" id="testCfg" type="button" data-i18n="settings.test">Test connection</button>
+      <button class="btn primary" id="saveCfg" type="submit" data-i18n="settings.save">Save settings</button>
+      <p class="testResult" id="testResult"></p>
+    </div>
+    <p class="privacy"><b data-i18n="settings.privacyLead">Private by default.</b> <span data-i18n="settings.privacyBody">No backend, no analytics. The key lives in this browser and is sent only to the endpoint you enter. An entry is sent to that endpoint only when you press AI reading.</span></p>
+  </form>
+</div>
+
+<footer class="foot">
+  <div class="footIcons">
+    <button class="footIcon" id="footShare" type="button" data-i18n-attr="aria-label:foot.share;title:foot.share" aria-label="Share" title="Share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button>
+    <button class="footIcon" id="contactBtn" data-contact-open type="button" data-i18n-attr="aria-label:foot.contact;title:foot.contact" aria-label="Contact" title="Contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></button>
+    <a class="footIcon" href="https://github.com/jctansg" target="_blank" rel="noopener" data-i18n-attr="aria-label:foot.github;title:foot.github" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+  </div>
+</footer>
+
+<div class="sheet" id="contactSheet" hidden>
+  <div class="sheetBackdrop" data-close-contact></div>
+  <div class="sheetPanel contactPanel" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <div class="sheetHead">
+      <div>
+        <h2 id="contactTitle" data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.desc">Questions, feedback, or bug reports — we read every message.</p>
+      </div>
+      <button class="closeBtn" type="button" data-close-contact data-i18n-attr="aria-label:ui.close;title:ui.close" aria-label="Close">✕</button>
+    </div>
+    <form class="contactForm" id="contactForm" novalidate>
+      <label class="contactField"><span data-i18n="contact.name">Name</span>
+        <input class="input" id="cfName" name="name" type="text" required maxlength="100" autocomplete="name"></label>
+      <label class="contactField"><span data-i18n="contact.email">Email</span>
+        <input class="input" id="cfEmail" name="email" type="email" required maxlength="200" autocomplete="email"></label>
+      <label class="contactField"><span data-i18n="contact.message">Message</span>
+        <textarea class="input" id="cfMessage" name="message" rows="5" required minlength="10" maxlength="5000"></textarea></label>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn primary cSend" id="cfSend" type="submit"><span data-i18n="contact.send">Send</span></button>
+      <p class="cStatus fine" id="contactStatus" role="status" hidden></p>
+    </form>
+  </div>
+</div>
+
+<div class="toastHost" id="toastHost" aria-live="polite"></div>
+
+
+<script type="module" src="app.js"></script>
+<script>
+/* Register the service worker so the app works offline after one visit. */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  });
+}
+</script>
+</body>
+</html>

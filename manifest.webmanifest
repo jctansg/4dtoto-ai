@@ -1,0 +1,18 @@
+{
+  "name": "4D TOTO AI — dream to numbers",
+  "short_name": "4D TOTO AI",
+  "description": "Turn a dream, memory or omen into 4D sets and TOTO lines with a reason for every number. On-device by default, with an optional AI endpoint.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e6",
+  "theme_color": "#22314a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
