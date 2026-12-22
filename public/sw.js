@@ -3,9 +3,9 @@
  * Same-origin files are network-first, with the cache as an offline fallback.
  * Font stylesheets are cache-first because they change rarely. Requests to a
  * user-configured AI endpoint are never intercepted or cached.
- * Cache name: 4dtoto-ai-v1.
+ * Cache name: 4dtoto-ai-v2.
  */
-const CACHE = '4dtoto-ai-v1';
+const CACHE = '4dtoto-ai-v2';
 
 const CDN_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 

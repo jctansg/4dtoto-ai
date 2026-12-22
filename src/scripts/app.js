@@ -9,7 +9,7 @@
  * State lives under one localStorage key (aikit.4dtoto, kept for compatibility
  * with the original single-file app). UI text goes through t() from i18n.js.
  * ========================================================================== */
-import { t, applyStaticI18n } from './i18n.js';
+import { t } from '../lib/i18n.js';
 
 'use strict';
 
@@ -19,8 +19,6 @@ const UI_LANG = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase(
 const DATE_LOCALE = DATE_LOCALES[UI_LANG] || 'en-SG';
 
 /* Translate the static markup before the app reads or writes any of it. */
-applyStaticI18n();
-
 /** localStorage key; unchanged from the original single-file app. */
 const LS_KEY = 'aikit.4dtoto';
 /** @returns {Element|null} first element matching selector within root (or document). */
@@ -1526,10 +1524,10 @@ function wireChrome() {
   const items = Array.from(langMenu.querySelectorAll('li'));
   const full = langBtn.querySelector('.lang-full');
   const code = langBtn.querySelector('.lang-code');
-  const current = location.pathname.split('/').pop() || 'index.html';
+  const current = document.documentElement.dataset.lang || 'en';
 
   items.forEach(li => {
-    const on = li.dataset.value === current;
+    const on = li.dataset.lang === current;
     li.setAttribute('aria-selected', String(on));
     if (on) { full.textContent = li.dataset.full; code.textContent = li.dataset.code; }
   });
